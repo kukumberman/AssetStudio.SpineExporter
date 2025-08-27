@@ -1,0 +1,7 @@
+Put AssetStudio files so path should match following criteria:
+
+```
+Lib/AssetStudio/AssetStudio.dll
+Lib/AssetStudio/AssetStudioUtility.dll
+```
+etc.
